@@ -1,0 +1,33 @@
+# Checks the samples on every push: every file belongs to a sample in samples.json, and the content check of the
+# public export passes (forbidden terms in paths, text, UTF-16 and inside the project archives; denied paths; file size).
+name: Check
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Manifest and content
+    # the public repository only receives checked release states
+    if: github.repository != 'factorybyte64/OpenPEData-samples'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+
+      - name: Manifest
+        run: python3 scripts/samples.py check
+
+      - name: Content
+        shell: pwsh
+        env:
+          PUBLIC_FORBIDDEN_TERMS: ${{ secrets.PUBLIC_FORBIDDEN_TERMS }}
+        run: ./.github/public-export/Export-Public.ps1 -Ref HEAD -Destination "$env:RUNNER_TEMP/export"

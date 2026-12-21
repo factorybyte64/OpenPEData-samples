@@ -1,0 +1,66 @@
+# Builds OpenPEData-samples-X.Y.Z.zip and its SHA-256 for a tag vX.Y.Z and publishes them as a GitHub release.
+# Public repository: release versions handed over by publish-public.yml. Private repository: only pre-release
+# versions (vX.Y.Z-dev.N) for unreleased work.
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Build archive and publish release
+    if: github.repository == 'factorybyte64/OpenPEData-samples' || contains(github.ref_name, '-')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      TAG: ${{ github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+
+      - name: Check tag and version
+        shell: bash
+        run: |
+          if [[ ! "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$ ]]; then
+            echo "::error::'$TAG' is not a release tag (vX.Y.Z)"; exit 1
+          fi
+          version=$(python3 -c "import json; print(json.load(open('samples.json'))['version'])")
+          if [ "$version" != "${TAG#v}" ]; then
+            echo "::error::samples.json has version $version, the tag is $TAG"; exit 1
+          fi
+
+      - name: Build archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          name="OpenPEData-samples-${TAG#v}.zip"
+          python3 scripts/samples.py zip "$RUNNER_TEMP/$name"
+          (cd "$RUNNER_TEMP" && sha256sum "$name" > "$name.sha256")
+          cat "$RUNNER_TEMP/$name.sha256"
+
+      - name: Publish release
+        shell: bash
+        run: |
+          set -euo pipefail
+          name="OpenPEData-samples-${TAG#v}.zip"
+          sha=$(cut -d' ' -f1 "$RUNNER_TEMP/$name.sha256")
+          count=$(python3 -c "import json; print(len(json.load(open('samples.json'))['samples']))")
+          notes="Test projects for OpenPEData: $count samples.
+
+          \`$name\`, SHA-256 \`$sha\`"
+          prerelease=()
+          [[ "$TAG" == *-* ]] && prerelease=(--prerelease)
+          gh release create "$TAG" "$RUNNER_TEMP/$name" "$RUNNER_TEMP/$name.sha256" \
+            --title "OpenPEData samples ${TAG#v}" --notes "$notes" --verify-tag "${prerelease[@]}"

@@ -1,0 +1,258 @@
+{
+ "source": "TIA Portal Openness: Device.DeviceItems (recursive), DeviceItem.Addresses, NetworkInterface.Nodes",
+ "devices": [
+  {
+   "name": "PLC_1200",
+   "items": [
+    {
+     "name": "Rack_0",
+     "position": 0,
+     "orderNumber": "Rack"
+    },
+    {
+     "name": "PLC_1200",
+     "position": 1,
+     "orderNumber": "6ES7 214-1AG40-0XB0"
+    },
+    {
+     "name": "Card reader/writer",
+     "position": 4
+    },
+    {
+     "name": "PROFINET interface_1",
+     "position": 32768
+    },
+    {
+     "name": "Port_1",
+     "position": 32769
+    },
+    {
+     "name": "HSC_1",
+     "position": 16,
+     "addresses": [
+      {
+       "ioType": "Input",
+       "startAddress": 1000,
+       "length": 32
+      }
+     ]
+    },
+    {
+     "name": "HSC_2",
+     "position": 17,
+     "addresses": [
+      {
+       "ioType": "Input",
+       "startAddress": 1004,
+       "length": 32
+      }
+     ]
+    },
+    {
+     "name": "HSC_3",
+     "position": 18,
+     "addresses": [
+      {
+       "ioType": "Input",
+       "startAddress": 1008,
+       "length": 32
+      }
+     ]
+    },
+    {
+     "name": "HSC_4",
+     "position": 19,
+     "addresses": [
+      {
+       "ioType": "Input",
+       "startAddress": 1012,
+       "length": 32
+      }
+     ]
+    },
+    {
+     "name": "HSC_5",
+     "position": 20,
+     "addresses": [
+      {
+       "ioType": "Input",
+       "startAddress": 1016,
+       "length": 32
+      }
+     ]
+    },
+    {
+     "name": "HSC_6",
+     "position": 21,
+     "addresses": [
+      {
+       "ioType": "Input",
+       "startAddress": 1020,
+       "length": 32
+      }
+     ]
+    },
+    {
+     "name": "AI 2_1",
+     "position": 2,
+     "addresses": [
+      {
+       "ioType": "Input",
+       "startAddress": 64,
+       "length": 32
+      }
+     ]
+    },
+    {
+     "name": "DI 14/DQ 10_1",
+     "position": 1,
+     "addresses": [
+      {
+       "ioType": "Input",
+       "startAddress": 0,
+       "length": 16
+      },
+      {
+       "ioType": "Output",
+       "startAddress": 0,
+       "length": 16
+      }
+     ]
+    },
+    {
+     "name": "OPC UA",
+     "position": 254
+    },
+    {
+     "name": "Pulse_1",
+     "position": 32,
+     "addresses": [
+      {
+       "ioType": "Output",
+       "startAddress": 1000,
+       "length": 16
+      }
+     ]
+    },
+    {
+     "name": "Pulse_2",
+     "position": 33,
+     "addresses": [
+      {
+       "ioType": "Output",
+       "startAddress": 1002,
+       "length": 16
+      }
+     ]
+    },
+    {
+     "name": "Pulse_3",
+     "position": 34,
+     "addresses": [
+      {
+       "ioType": "Output",
+       "startAddress": 1004,
+       "length": 16
+      }
+     ]
+    },
+    {
+     "name": "Pulse_4",
+     "position": 35,
+     "addresses": [
+      {
+       "ioType": "Output",
+       "startAddress": 1006,
+       "length": 16
+      }
+     ]
+    }
+   ],
+   "nodes": [
+    {
+     "type": "Ethernet",
+     "address": "192.168.0.1",
+     "subnet": null
+    }
+   ]
+  },
+  {
+   "name": "PLC_300",
+   "items": [
+    {
+     "name": "Rail_0",
+     "position": 0,
+     "orderNumber": "6ES7 390-1***0-0AA0"
+    },
+    {
+     "name": "PLC_300",
+     "position": 2,
+     "orderNumber": "6ES7 315-2EH14-0AB0",
+     "addresses": [
+      {
+       "ioType": "Substitute",
+       "startAddress": 32767,
+       "length": 8
+      }
+     ]
+    },
+    {
+     "name": "PROFINET interface_1",
+     "position": 2,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 2046,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "Port_1",
+     "position": 1,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 2045,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "Port_2",
+     "position": 2,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 2044,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "MPI/DP interface_1",
+     "position": 1,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 2047,
+       "length": 0
+      }
+     ]
+    }
+   ],
+   "nodes": [
+    {
+     "type": "Ethernet",
+     "address": "192.168.0.1",
+     "subnet": null
+    },
+    {
+     "type": "Mpi",
+     "address": "2",
+     "subnet": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+FUNCTION_BLOCK FB 10
+(*$_COM  Batch sequence*)
+
+CMPSET
+         S7Graph-Version: 4000
+         WarningLevel: All
+         FBInterface: Standard
+         SSBLevel: Array
+         ASMsgLevel: YesAndSend
+         TargetMachine: AS300
+         RuntimeBlock: FC 
+         CritAvail: F
+         SSkipOn: F
+         AckReq: T
+         SyncAvail: T
+         PermILMan: T
+END_CMPSET
+
+(*$_SETTINGS
+         ProgLang: LAD
+*)
+
+INITIAL_STEP Idle (*$_NUM 1*):
+(*$_COM  Waits for the start*)
+
+Q8.0   (R)
+M20.0   (S1R)
+M20.1   (S0S)
+END_STEP
+
+STEP Fill (*$_NUM 2*):
+(*$_COM Opens the inlet*)
+
+SUPERVISION
+ CONDITION := I8.6 AND I8.7 
+END_SUPERVISION
+INTERLOCK
+ CONDITION := I8.5 
+END_INTERLOCK
+Q8.0   (S)
+Q8.1   (NC)
+END_STEP
+
+STEP Heat (*$_NUM 3*):
+(*$_COM Heats the batch*)
+
+Q8.2   (N)
+Q8.3   (D   T#5S)
+END_STEP
+
+STEP Stir (*$_NUM 4*):
+(*$_COM Stirs while heating*)
+
+Q8.4   (N)
+Q8.5   (L   T#2S)
+END_STEP
+
+STEP Drain (*$_NUM 5*):
+(*$_COM Opens the outlet*)
+
+Q8.6   (N)
+END_STEP
+
+STEP Rinse (*$_NUM 6*):
+(*$_COM Rinses the tank*)
+
+Q8.7   (N)
+END_STEP
+
+TRANSITION Start (*$_NUM 1*)
+  FROM Idle
+  TO Fill
+CONDITION := I8.0 AND NOT I8.1 
+END_TRANSITION
+
+TRANSITION Filled (*$_NUM 2*)
+  FROM Fill
+  TO (Heat, Stir) :
+CONDITION := I8.2 
+END_TRANSITION
+
+TRANSITION Heated (*$_NUM 3*)
+  FROM ( Heat, Stir) 
+  TO Drain
+CONDITION := I8.3 AND (I8.4 OR I9.3) 
+END_TRANSITION
+
+TRANSITION Empty (*$_NUM 4*)
+  FROM Drain
+  TO Idle (*$_JUMP*)
+CONDITION := I9.0 AND NOT I9.1 
+END_TRANSITION
+
+TRANSITION Dirty (*$_NUM 5*)
+  FROM Drain
+  TO Rinse
+CONDITION := I9.0 AND I9.1 
+END_TRANSITION
+
+TRANSITION Rinsed (*$_NUM 6*)
+  FROM Rinse
+  TO Idle (*$_JUMP*)
+CONDITION := I9.2 
+END_TRANSITION
+
+END_FUNCTION_BLOCK

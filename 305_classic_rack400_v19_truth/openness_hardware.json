@@ -1,0 +1,162 @@
+{
+ "source": "TIA Portal Openness: Device.DeviceItems (recursive), DeviceItem.Addresses, NetworkInterface.Nodes",
+ "devices": [
+  {
+   "name": "S7-400 station",
+   "items": [
+    {
+     "name": "UR1_0",
+     "position": 0,
+     "orderNumber": "6ES7 400-1TA01-0AA0"
+    },
+    {
+     "name": "PLC_400",
+     "position": 2,
+     "orderNumber": "6ES7 414-3EM07-0AB0",
+     "addresses": [
+      {
+       "ioType": "Substitute",
+       "startAddress": 32767,
+       "length": 8
+      }
+     ]
+    },
+    {
+     "name": "PROFINET interface_1",
+     "position": 5,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 8190,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "Port_1",
+     "position": 1,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 8189,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "Port_2",
+     "position": 2,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 8188,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "MPI/DP interface_1",
+     "position": 2,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 8191,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "PS 407 4A",
+     "position": 1,
+     "orderNumber": "6ES7 407-0DA02-0AA0"
+    },
+    {
+     "name": "DI 32",
+     "position": 5,
+     "orderNumber": "6ES7 421-1BL01-0AA0",
+     "addresses": [
+      {
+       "ioType": "Input",
+       "startAddress": 0,
+       "length": 32
+      }
+     ]
+    },
+    {
+     "name": "DO 32",
+     "position": 6,
+     "orderNumber": "6ES7 422-1BL00-0AA0",
+     "addresses": [
+      {
+       "ioType": "Output",
+       "startAddress": 0,
+       "length": 32
+      }
+     ]
+    },
+    {
+     "name": "CP 443-1",
+     "position": 7,
+     "orderNumber": "6GK7 443-1EX30-0XE0",
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 8187,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "PROFINET interface_1",
+     "position": 1,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 8186,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "Port_1",
+     "position": 1,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 8185,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "Port_2",
+     "position": 2,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 8184,
+       "length": 0
+      }
+     ]
+    }
+   ],
+   "nodes": [
+    {
+     "type": "Ethernet",
+     "address": "192.168.0.1",
+     "subnet": null
+    },
+    {
+     "type": "Mpi",
+     "address": "2",
+     "subnet": null
+    },
+    {
+     "type": "Ethernet",
+     "address": "192.168.0.1",
+     "subnet": null
+    }
+   ]
+  }
+ ]
+}

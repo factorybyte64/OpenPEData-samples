@@ -1,0 +1,141 @@
+{
+ "source": "TIA Portal Openness: Device.DeviceItems (recursive), DeviceItem.Addresses, NetworkInterface.Nodes",
+ "devices": [
+  {
+   "name": "S7-300 station",
+   "items": [
+    {
+     "name": "Rail_0",
+     "position": 0,
+     "orderNumber": "6ES7 390-1***0-0AA0"
+    },
+    {
+     "name": "PLC_300",
+     "position": 2,
+     "orderNumber": "6ES7 315-2EH14-0AB0",
+     "addresses": [
+      {
+       "ioType": "Substitute",
+       "startAddress": 32767,
+       "length": 8
+      }
+     ]
+    },
+    {
+     "name": "PROFINET interface_1",
+     "position": 2,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 2046,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "Port_1",
+     "position": 1,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 2045,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "Port_2",
+     "position": 2,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 2044,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "MPI/DP interface_1",
+     "position": 1,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 2047,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "PS 307 5A",
+     "position": 1,
+     "orderNumber": "6ES7 307-1EA01-0AA0"
+    },
+    {
+     "name": "DI 16",
+     "position": 4,
+     "orderNumber": "6ES7 321-1BH02-0AA0",
+     "addresses": [
+      {
+       "ioType": "Input",
+       "startAddress": 0,
+       "length": 16
+      }
+     ]
+    },
+    {
+     "name": "DO 16",
+     "position": 5,
+     "orderNumber": "6ES7 322-1BH01-0AA0",
+     "addresses": [
+      {
+       "ioType": "Output",
+       "startAddress": 4,
+       "length": 16
+      }
+     ]
+    },
+    {
+     "name": "AI 8",
+     "position": 6,
+     "orderNumber": "6ES7 331-7KF02-0AB0",
+     "addresses": [
+      {
+       "ioType": "Input",
+       "startAddress": 288,
+       "length": 128
+      }
+     ]
+    },
+    {
+     "name": "DI16/DO16",
+     "position": 7,
+     "orderNumber": "6ES7 323-1BL00-0AA0",
+     "addresses": [
+      {
+       "ioType": "Input",
+       "startAddress": 12,
+       "length": 16
+      },
+      {
+       "ioType": "Output",
+       "startAddress": 12,
+       "length": 16
+      }
+     ]
+    }
+   ],
+   "nodes": [
+    {
+     "type": "Ethernet",
+     "address": "192.168.0.1",
+     "subnet": null
+    },
+    {
+     "type": "Mpi",
+     "address": "2",
+     "subnet": null
+    }
+   ]
+  }
+ ]
+}

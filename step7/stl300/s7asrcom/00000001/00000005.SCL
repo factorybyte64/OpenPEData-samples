@@ -1,0 +1,69 @@
+// Scaling and limit monitoring
+
+FUNCTION FC20 : INT
+TITLE = 'Limit a value'
+VAR_INPUT
+    Value : INT;
+    Low   : INT;
+    High  : INT;
+END_VAR
+BEGIN
+    IF Value < Low THEN
+        FC20 := Low;
+    ELSIF Value > High THEN
+        FC20 := High;
+    ELSE
+        FC20 := Value;
+    END_IF;
+END_FUNCTION
+
+FUNCTION_BLOCK FB20
+TITLE = 'Average of the last values'
+VAR_INPUT
+    Sample : INT;
+    Reset  : BOOL;
+END_VAR
+VAR_OUTPUT
+    Average : INT;
+    Full    : BOOL;
+END_VAR
+VAR
+    Values : ARRAY [0 .. 7] OF INT;
+    Count  : INT;
+    Index  : INT;
+END_VAR
+VAR_TEMP
+    Sum : DINT;
+    I   : INT;
+END_VAR
+BEGIN
+    IF Reset THEN
+        FOR I := 0 TO 7 DO
+            Values[I] := 0;
+        END_FOR;
+        Count := 0;
+        Index := 0;
+    ELSE
+        Values[Index] := FC20(Value := Sample, Low := -1000, High := 1000);
+        Index := (Index + 1) MOD 8;
+        IF Count < 8 THEN
+            Count := Count + 1;
+        END_IF;
+    END_IF;
+
+    Sum := 0;
+    FOR I := 0 TO 7 DO
+        Sum := Sum + Values[I];
+    END_FOR;
+
+    CASE Count OF
+        0:
+            Average := 0;
+        1 .. 7:
+            Average := DINT_TO_INT(Sum / Count);
+        ELSE
+            Average := DINT_TO_INT(Sum / 8);
+    END_CASE;
+
+    Full := Count >= 8;
+END_FUNCTION_BLOCK

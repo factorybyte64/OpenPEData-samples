@@ -1,0 +1,247 @@
+{
+ "source": "TIA Portal Openness: Device.DeviceItems (recursive), DeviceItem.Addresses, NetworkInterface.Nodes",
+ "devices": [
+  {
+   "name": "S7-300 DP station",
+   "items": [
+    {
+     "name": "Rail_0",
+     "position": 0,
+     "orderNumber": "6ES7 390-1***0-0AA0"
+    },
+    {
+     "name": "PLC_DP",
+     "position": 2,
+     "orderNumber": "6ES7 315-2EH14-0AB0",
+     "addresses": [
+      {
+       "ioType": "Substitute",
+       "startAddress": 32767,
+       "length": 8
+      }
+     ]
+    },
+    {
+     "name": "PROFINET interface_1",
+     "position": 2,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 2046,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "Port_1",
+     "position": 1,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 2045,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "Port_2",
+     "position": 2,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 2044,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "MPI/DP interface_1",
+     "position": 1,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 2047,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "PS 307 5A",
+     "position": 1,
+     "orderNumber": "6ES7 307-1EA01-0AA0"
+    },
+    {
+     "name": "DI 16",
+     "position": 4,
+     "orderNumber": "6ES7 321-1BH02-0AA0",
+     "addresses": [
+      {
+       "ioType": "Input",
+       "startAddress": 0,
+       "length": 16
+      }
+     ]
+    }
+   ],
+   "nodes": [
+    {
+     "type": "Ethernet",
+     "address": "192.168.0.1",
+     "subnet": "PN/IE_1"
+    },
+    {
+     "type": "Profibus",
+     "address": "2",
+     "subnet": "PROFIBUS_1"
+    }
+   ]
+  },
+  {
+   "name": "ET 200M",
+   "items": [
+    {
+     "name": "Rail_0",
+     "position": 0,
+     "orderNumber": "6ES7 390-1***0-0AA0"
+    },
+    {
+     "name": "IM 153-1",
+     "position": 2,
+     "orderNumber": "6ES7 153-1AA03-0XB0",
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 2043,
+       "length": 0
+      },
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 2042,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "DI 16 remote",
+     "position": 4,
+     "orderNumber": "6ES7 321-1BH02-0AA0",
+     "addresses": [
+      {
+       "ioType": "Input",
+       "startAddress": 2,
+       "length": 16
+      }
+     ]
+    },
+    {
+     "name": "DO 16 remote",
+     "position": 5,
+     "orderNumber": "6ES7 322-1BH01-0AA0",
+     "addresses": [
+      {
+       "ioType": "Output",
+       "startAddress": 0,
+       "length": 16
+      }
+     ]
+    }
+   ],
+   "nodes": [
+    {
+     "type": "Profibus",
+     "address": "3",
+     "subnet": "PROFIBUS_1"
+    }
+   ]
+  },
+  {
+   "name": "ET 200S",
+   "items": [
+    {
+     "name": "Rack_0",
+     "position": 0
+    },
+    {
+     "name": "IM 151-3 PN",
+     "position": 0,
+     "orderNumber": "6ES7 151-3BA23-0AB0"
+    },
+    {
+     "name": "PROFINET interface",
+     "position": 1,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 2039,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "Port_1",
+     "position": 1,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 2038,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "Port_2",
+     "position": 2,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 2037,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "IM 151-3 PN",
+     "position": 0,
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 2040,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "PM-E",
+     "position": 1,
+     "orderNumber": "6ES7 138-4CA01-0AA0",
+     "addresses": [
+      {
+       "ioType": "Diagnosis",
+       "startAddress": 2036,
+       "length": 0
+      }
+     ]
+    },
+    {
+     "name": "4DI",
+     "position": 2,
+     "orderNumber": "6ES7 131-4BD01-0AA0",
+     "addresses": [
+      {
+       "ioType": "Input",
+       "startAddress": 4,
+       "length": 4
+      }
+     ]
+    }
+   ],
+   "nodes": [
+    {
+     "type": "Ethernet",
+     "address": "192.168.0.2",
+     "subnet": "PN/IE_1"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2554 @@
+{
+  "version": "1.0.0",
+  "samples": [
+    {
+      "name": "000_empty",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "000_empty.zap21"
+      ]
+    },
+    {
+      "name": "000_empty2",
+      "kind": "tia-project-folder",
+      "tia": "V21",
+      "paths": [
+        "000_empty2/"
+      ]
+    },
+    {
+      "name": "000_empty_resave",
+      "kind": "tia-project-folder",
+      "tia": "V21",
+      "paths": [
+        "000_empty_resave/"
+      ]
+    },
+    {
+      "name": "001_devgroup",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "001_devgroup.zap21",
+        "001_devgroup_truth/"
+      ]
+    },
+    {
+      "name": "002_cpu",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "002_cpu.zap21",
+        "002_cpu_truth/"
+      ]
+    },
+    {
+      "name": "003_tagtable",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "003_tagtable.zap21",
+        "003_tagtable_truth/"
+      ]
+    },
+    {
+      "name": "004_fb",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "004_fb.zap21",
+        "004_fb_truth/"
+      ]
+    },
+    {
+      "name": "005_tag_int",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "005_tag_int.zap21",
+        "005_tag_int_truth/"
+      ]
+    },
+    {
+      "name": "006_tag_addr",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "006_tag_addr.zap21",
+        "006_tag_addr_truth/"
+      ]
+    },
+    {
+      "name": "007_tag_comment",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "007_tag_comment.zap21",
+        "007_tag_comment_truth/"
+      ]
+    },
+    {
+      "name": "008_tag_flags",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "008_tag_flags.zap21",
+        "008_tag_flags_truth/"
+      ]
+    },
+    {
+      "name": "009_tag_rename",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "009_tag_rename.zap21",
+        "009_tag_rename_truth/"
+      ]
+    },
+    {
+      "name": "010_dev_in_group",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "010_dev_in_group.zap21",
+        "010_dev_in_group_truth/"
+      ]
+    },
+    {
+      "name": "011_tagtable_folder",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "011_tagtable_folder.zap21",
+        "011_tagtable_folder_truth/"
+      ]
+    },
+    {
+      "name": "012_tags_multi",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "012_tags_multi.zap21",
+        "012_tags_multi_truth/"
+      ]
+    },
+    {
+      "name": "013_tag_umlaut",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "013_tag_umlaut.zap21",
+        "013_tag_umlaut_truth/"
+      ]
+    },
+    {
+      "name": "014_tag_delete",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "014_tag_delete.zap21",
+        "014_tag_delete_truth/"
+      ]
+    },
+    {
+      "name": "015_cpu2",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "015_cpu2.zap21",
+        "015_cpu2_truth/"
+      ]
+    },
+    {
+      "name": "016_tag_accessible",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "016_tag_accessible.zap21",
+        "016_tag_accessible_truth/"
+      ]
+    },
+    {
+      "name": "017_udt",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "017_udt.zap21",
+        "017_udt_truth/"
+      ]
+    },
+    {
+      "name": "018_db_global",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "018_db_global.zap21",
+        "018_db_global_truth/"
+      ]
+    },
+    {
+      "name": "019_db_instance",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "019_db_instance.zap21",
+        "019_db_instance_truth/"
+      ]
+    },
+    {
+      "name": "020_block_group",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "020_block_group.zap21",
+        "020_block_group_truth/"
+      ]
+    },
+    {
+      "name": "021_mastercopy",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "021_mastercopy.zap21",
+        "021_mastercopy_truth/"
+      ]
+    },
+    {
+      "name": "022_db_udt",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "022_db_udt.zap21",
+        "022_db_udt_truth/"
+      ]
+    },
+    {
+      "name": "023_fb_iface",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "023_fb_iface.zap21",
+        "023_fb_iface_truth/"
+      ]
+    },
+    {
+      "name": "024_fc_iface",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "024_fc_iface.zap21",
+        "024_fc_iface_truth/"
+      ]
+    },
+    {
+      "name": "025_fb_idb",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "025_fb_idb.zap21",
+        "025_fb_idb_truth/"
+      ]
+    },
+    {
+      "name": "026_fc_scl",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "026_fc_scl.zap21",
+        "026_fc_scl_truth/"
+      ]
+    },
+    {
+      "name": "027_fc_lad",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "027_fc_lad.zap21",
+        "027_fc_lad_truth/"
+      ]
+    },
+    {
+      "name": "028_fc_fbd",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "028_fc_fbd.zap21",
+        "028_fc_fbd_truth/"
+      ]
+    },
+    {
+      "name": "029_fb_idb_value",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "029_fb_idb_value.zap21",
+        "029_fb_idb_value_truth/"
+      ]
+    },
+    {
+      "name": "030_scl_all",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "030_scl_all.zap21",
+        "030_scl_all_truth/"
+      ]
+    },
+    {
+      "name": "031_lad_all",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "031_lad_all.zap21",
+        "031_lad_all_truth/"
+      ]
+    },
+    {
+      "name": "032_fbd_all",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "032_fbd_all.zap21",
+        "032_fbd_all_truth/"
+      ]
+    },
+    {
+      "name": "034_flg_misc",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "034_flg_misc.zap21",
+        "034_flg_misc_truth/"
+      ]
+    },
+    {
+      "name": "035_scl_rest",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "035_scl_rest.zap21",
+        "035_scl_rest_truth/"
+      ]
+    },
+    {
+      "name": "036_tech",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "036_tech.zap21",
+        "036_tech_truth/"
+      ]
+    },
+    {
+      "name": "037_lad_xml",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "037_lad_xml.zap21",
+        "037_lad_xml_truth/"
+      ]
+    },
+    {
+      "name": "038_comm_hw",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "038_comm_hw.zap21",
+        "038_comm_hw_truth/"
+      ]
+    },
+    {
+      "name": "039_fw41",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "039_fw41.zap21",
+        "039_fw41_truth/"
+      ]
+    },
+    {
+      "name": "040_s71200",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "040_s71200.zap21",
+        "040_s71200_truth/"
+      ]
+    },
+    {
+      "name": "041_plc_alarm_fb",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "041_plc_alarm_fb.zap21",
+        "041_plc_alarm_fb_truth/"
+      ]
+    },
+    {
+      "name": "042_plc_alarm_idb",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "042_plc_alarm_idb.zap21",
+        "042_plc_alarm_idb_truth/"
+      ]
+    },
+    {
+      "name": "043_plc_alarm_text",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "043_plc_alarm_text.zap21",
+        "043_plc_alarm_text_truth/"
+      ]
+    },
+    {
+      "name": "044_plc_alarm_class",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "044_plc_alarm_class.zap21",
+        "044_plc_alarm_class_truth/"
+      ]
+    },
+    {
+      "name": "045_plc_textlist",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "045_plc_textlist.zap21",
+        "045_plc_textlist_truth/"
+      ]
+    },
+    {
+      "name": "046_plc_textlist_entry",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "046_plc_textlist_entry.zap21",
+        "046_plc_textlist_entry_truth/"
+      ]
+    },
+    {
+      "name": "047_plc_watch_table",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "047_plc_watch_table.zap21",
+        "047_plc_watch_table_truth/"
+      ]
+    },
+    {
+      "name": "048_plc_watch_entry",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "048_plc_watch_entry.zap21",
+        "048_plc_watch_entry_truth/"
+      ]
+    },
+    {
+      "name": "049_plc_unit",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "049_plc_unit.zap21",
+        "049_plc_unit_truth/"
+      ]
+    },
+    {
+      "name": "050_plc_unit_b",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "050_plc_unit_b.zap21",
+        "050_plc_unit_b_truth/"
+      ]
+    },
+    {
+      "name": "051_plc_unit_relation",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "051_plc_unit_relation.zap21",
+        "051_plc_unit_relation_truth/"
+      ]
+    },
+    {
+      "name": "052_plc_to_param",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "052_plc_to_param.zap21",
+        "052_plc_to_param_truth/"
+      ]
+    },
+    {
+      "name": "053_plc_to_inverse",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "053_plc_to_inverse.zap21",
+        "053_plc_to_inverse_truth/"
+      ]
+    },
+    {
+      "name": "054_plc_opcua_interface",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "054_plc_opcua_interface.zap21",
+        "054_plc_opcua_interface_truth/"
+      ]
+    },
+    {
+      "name": "055_plc_opcua_disabled",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "055_plc_opcua_disabled.zap21",
+        "055_plc_opcua_disabled_truth/"
+      ]
+    },
+    {
+      "name": "056_plc_prodiag_fb",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "056_plc_prodiag_fb.zap21",
+        "056_plc_prodiag_fb_truth/"
+      ]
+    },
+    {
+      "name": "057_plc_prodiag_supervision",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "057_plc_prodiag_supervision.zap21",
+        "057_plc_prodiag_supervision_truth/"
+      ]
+    },
+    {
+      "name": "058_plc_textlist_range",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "058_plc_textlist_range.zap21",
+        "058_plc_textlist_range_truth/"
+      ]
+    },
+    {
+      "name": "059_db_symbols",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "059_db_symbols.zap21",
+        "059_db_symbols_truth/"
+      ]
+    },
+    {
+      "name": "060_db_attrs",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "060_db_attrs.zap21",
+        "060_db_attrs_truth/"
+      ]
+    },
+    {
+      "name": "061_fc_stl",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "061_fc_stl.zap21",
+        "061_fc_stl_truth/"
+      ]
+    },
+    {
+      "name": "062_fb_stl",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "062_fb_stl.zap21",
+        "062_fb_stl_truth/"
+      ]
+    },
+    {
+      "name": "063_multi_plc",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "063_multi_plc.zap21",
+        "063_multi_plc_truth/"
+      ]
+    },
+    {
+      "name": "064_stl_all",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "064_stl_all.zap21",
+        "064_stl_all_truth/"
+      ]
+    },
+    {
+      "name": "065_db_iec_timer",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "065_db_iec_timer.zap21",
+        "065_db_iec_timer_truth/"
+      ]
+    },
+    {
+      "name": "066_sys_fb_instances",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "066_sys_fb_instances.zap21",
+        "066_sys_fb_instances_truth/"
+      ]
+    },
+    {
+      "name": "067_tsend_trcv_single",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "067_tsend_trcv_single.zap21",
+        "067_tsend_trcv_single_truth/"
+      ]
+    },
+    {
+      "name": "068_motion_tos",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "068_motion_tos.zap21",
+        "068_motion_tos_truth/"
+      ]
+    },
+    {
+      "name": "069_safety_compiled",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "069_safety_compiled.zap21",
+        "069_safety_compiled_truth/"
+      ]
+    },
+    {
+      "name": "070_db_khp_units",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "070_db_khp_units.zap21",
+        "070_db_khp_units_truth/"
+      ]
+    },
+    {
+      "name": "071_db_1200_300",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "071_db_1200_300.zap21",
+        "071_db_1200_300_truth/"
+      ]
+    },
+    {
+      "name": "072_motion_tcpu",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "072_motion_tcpu.zap21",
+        "072_motion_tcpu_truth/"
+      ]
+    },
+    {
+      "name": "073_code_stress",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "073_code_stress.zap21",
+        "073_code_stress_truth/"
+      ]
+    },
+    {
+      "name": "074_fb_graph",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "074_fb_graph.zap21",
+        "074_fb_graph_truth/"
+      ]
+    },
+    {
+      "name": "075_stl_calls",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "075_stl_calls.zap21",
+        "075_stl_calls_truth/"
+      ]
+    },
+    {
+      "name": "076_graph_actions",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "076_graph_actions.zap21",
+        "076_graph_actions_truth/"
+      ]
+    },
+    {
+      "name": "077_graph_branches",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "077_graph_branches.zap21",
+        "077_graph_branches_truth/"
+      ]
+    },
+    {
+      "name": "078_plc_force_entry",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "078_plc_force_entry.zap21",
+        "078_plc_force_entry_truth/"
+      ]
+    },
+    {
+      "name": "079_plc_to_hw_connect",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "079_plc_to_hw_connect.zap21",
+        "079_plc_to_hw_connect_truth/"
+      ]
+    },
+    {
+      "name": "080_graph_events",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "080_graph_events.zap21",
+        "080_graph_events_truth/"
+      ]
+    },
+    {
+      "name": "081_plc_opcua_nodes",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "081_plc_opcua_nodes.zap21",
+        "081_plc_opcua_nodes_truth/"
+      ]
+    },
+    {
+      "name": "082_plc_opcua_refns",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "082_plc_opcua_refns.zap21",
+        "082_plc_opcua_refns_truth/"
+      ]
+    },
+    {
+      "name": "100_hmi_device",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "100_hmi_device.zap21",
+        "100_hmi_device_truth/"
+      ]
+    },
+    {
+      "name": "101_hmi_base",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "101_hmi_base.zap21",
+        "101_hmi_base_truth/"
+      ]
+    },
+    {
+      "name": "102_hmi_tag_int",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "102_hmi_tag_int.zap21",
+        "102_hmi_tag_int_truth/"
+      ]
+    },
+    {
+      "name": "103_hmi_tag_ext",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "103_hmi_tag_ext.zap21",
+        "103_hmi_tag_ext_truth/"
+      ]
+    },
+    {
+      "name": "104_hmi_tag_cycle",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "104_hmi_tag_cycle.zap21",
+        "104_hmi_tag_cycle_truth/"
+      ]
+    },
+    {
+      "name": "105_hmi_tag_comment",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "105_hmi_tag_comment.zap21",
+        "105_hmi_tag_comment_truth/"
+      ]
+    },
+    {
+      "name": "106_hmi_tagtable_group",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "106_hmi_tagtable_group.zap21",
+        "106_hmi_tagtable_group_truth/"
+      ]
+    },
+    {
+      "name": "107_hmi_alarmclass",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "107_hmi_alarmclass.zap21",
+        "107_hmi_alarmclass_truth/"
+      ]
+    },
+    {
+      "name": "108_hmi_alarm_discrete",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "108_hmi_alarm_discrete.zap21",
+        "108_hmi_alarm_discrete_truth/"
+      ]
+    },
+    {
+      "name": "109_hmi_alarm_analog",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "109_hmi_alarm_analog.zap21",
+        "109_hmi_alarm_analog_truth/"
+      ]
+    },
+    {
+      "name": "110_hmi_screen",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "110_hmi_screen.zap21",
+        "110_hmi_screen_truth/"
+      ]
+    },
+    {
+      "name": "111_hmi_screen_rename",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "111_hmi_screen_rename.zap21",
+        "111_hmi_screen_rename_truth/"
+      ]
+    },
+    {
+      "name": "112_hmi_screen_backcolor",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "112_hmi_screen_backcolor.zap21",
+        "112_hmi_screen_backcolor_truth/"
+      ]
+    },
+    {
+      "name": "113_hmi_screen_group",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "113_hmi_screen_group.zap21",
+        "113_hmi_screen_group_truth/"
+      ]
+    },
+    {
+      "name": "114_hmi_screen2",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "114_hmi_screen2.zap21",
+        "114_hmi_screen2_truth/"
+      ]
+    },
+    {
+      "name": "115_hmi_item_rect",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "115_hmi_item_rect.zap21",
+        "115_hmi_item_rect_truth/"
+      ]
+    },
+    {
+      "name": "116_hmi_item_rect_pos",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "116_hmi_item_rect_pos.zap21",
+        "116_hmi_item_rect_pos_truth/"
+      ]
+    },
+    {
+      "name": "117_hmi_item_rect_color",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "117_hmi_item_rect_color.zap21",
+        "117_hmi_item_rect_color_truth/"
+      ]
+    },
+    {
+      "name": "118_hmi_item_text",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "118_hmi_item_text.zap21",
+        "118_hmi_item_text_truth/"
+      ]
+    },
+    {
+      "name": "119_hmi_screen_tag",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "119_hmi_screen_tag.zap21",
+        "119_hmi_screen_tag_truth/"
+      ]
+    },
+    {
+      "name": "120_hmi_item_iofield",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "120_hmi_item_iofield.zap21",
+        "120_hmi_item_iofield_truth/"
+      ]
+    },
+    {
+      "name": "121_hmi_item_iofield_pvtext",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "121_hmi_item_iofield_pvtext.zap21",
+        "121_hmi_item_iofield_pvtext_truth/"
+      ]
+    },
+    {
+      "name": "122_hmi_item_button",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "122_hmi_item_button.zap21",
+        "122_hmi_item_button_truth/"
+      ]
+    },
+    {
+      "name": "123_hmi_button_event",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "123_hmi_button_event.zap21",
+        "123_hmi_button_event_truth/"
+      ]
+    },
+    {
+      "name": "124_hmi_item_iofield_dyn",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "124_hmi_item_iofield_dyn.zap21",
+        "124_hmi_item_iofield_dyn_truth/"
+      ]
+    },
+    {
+      "name": "126_hmi_subnet",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "126_hmi_subnet.zap21",
+        "126_hmi_subnet_truth/"
+      ]
+    },
+    {
+      "name": "128_hmi_item_polyline",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "128_hmi_item_polyline.zap21",
+        "128_hmi_item_polyline_truth/"
+      ]
+    },
+    {
+      "name": "129_hmi_item_listbox",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "129_hmi_item_listbox.zap21",
+        "129_hmi_item_listbox_truth/"
+      ]
+    },
+    {
+      "name": "130_hmi_script_multiline",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "130_hmi_script_multiline.zap21",
+        "130_hmi_script_multiline_truth/"
+      ]
+    },
+    {
+      "name": "131_hmi_event_down",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "131_hmi_event_down.zap21",
+        "131_hmi_event_down_truth/"
+      ]
+    },
+    {
+      "name": "132_hmi_dyn_color",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "132_hmi_dyn_color.zap21",
+        "132_hmi_dyn_color_truth/"
+      ]
+    },
+    {
+      "name": "133_hmi_dyn_script",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "133_hmi_dyn_script.zap21",
+        "133_hmi_dyn_script_truth/"
+      ]
+    },
+    {
+      "name": "134_hmi_dyn_range3",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "134_hmi_dyn_range3.zap21",
+        "134_hmi_dyn_range3_truth/"
+      ]
+    },
+    {
+      "name": "135_hmi_item_alarmind",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "135_hmi_item_alarmind.zap21",
+        "135_hmi_item_alarmind_truth/"
+      ]
+    },
+    {
+      "name": "136_hmi_datalog",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "136_hmi_datalog.zap21",
+        "136_hmi_datalog_truth/"
+      ]
+    },
+    {
+      "name": "137_hmi_datalog_size",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "137_hmi_datalog_size.zap21",
+        "137_hmi_datalog_size_truth/"
+      ]
+    },
+    {
+      "name": "138_hmi_logging_tag",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "138_hmi_logging_tag.zap21",
+        "138_hmi_logging_tag_truth/"
+      ]
+    },
+    {
+      "name": "139_hmi_alarmlog",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "139_hmi_alarmlog.zap21",
+        "139_hmi_alarmlog_truth/"
+      ]
+    },
+    {
+      "name": "140_hmi_logging_cyclic",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "140_hmi_logging_cyclic.zap21",
+        "140_hmi_logging_cyclic_truth/"
+      ]
+    },
+    {
+      "name": "141_hmi_datalog_period",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "141_hmi_datalog_period.zap21",
+        "141_hmi_datalog_period_truth/"
+      ]
+    },
+    {
+      "name": "142_hmi_alarmlog_size",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "142_hmi_alarmlog_size.zap21",
+        "142_hmi_alarmlog_size_truth/"
+      ]
+    },
+    {
+      "name": "143_hmi_logging_cycle",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "143_hmi_logging_cycle.zap21",
+        "143_hmi_logging_cycle_truth/"
+      ]
+    },
+    {
+      "name": "144_hmi_datalog_backup",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "144_hmi_datalog_backup.zap21",
+        "144_hmi_datalog_backup_truth/"
+      ]
+    },
+    {
+      "name": "145_hmi_rt_gmp",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "145_hmi_rt_gmp.zap21",
+        "145_hmi_rt_gmp_truth/"
+      ]
+    },
+    {
+      "name": "146_hmi_audittrail_size",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "146_hmi_audittrail_size.zap21",
+        "146_hmi_audittrail_size_truth/"
+      ]
+    },
+    {
+      "name": "147_hmi_rt_panning",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "147_hmi_rt_panning.zap21",
+        "147_hmi_rt_panning_truth/"
+      ]
+    },
+    {
+      "name": "148_hmi_rt_maxlogin",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "148_hmi_rt_maxlogin.zap21",
+        "148_hmi_rt_maxlogin_truth/"
+      ]
+    },
+    {
+      "name": "149_hmi_rt_maxlogin_errors",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "149_hmi_rt_maxlogin_errors.zap21",
+        "149_hmi_rt_maxlogin_errors_truth/"
+      ]
+    },
+    {
+      "name": "150_hmi_rt_prodiag",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "150_hmi_rt_prodiag.zap21",
+        "150_hmi_rt_prodiag_truth/"
+      ]
+    },
+    {
+      "name": "151_hmi_rt_opcua",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "151_hmi_rt_opcua.zap21",
+        "151_hmi_rt_opcua_truth/"
+      ]
+    },
+    {
+      "name": "152_hmi_rt_reporting",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "152_hmi_rt_reporting.zap21",
+        "152_hmi_rt_reporting_truth/"
+      ]
+    },
+    {
+      "name": "153_hmi_lang_de",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "153_hmi_lang_de.zap21",
+        "153_hmi_lang_de_truth/"
+      ]
+    },
+    {
+      "name": "154_hmi_lang_enable",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "154_hmi_lang_enable.zap21",
+        "154_hmi_lang_enable_truth/"
+      ]
+    },
+    {
+      "name": "155_hmi_lang_logging",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "155_hmi_lang_logging.zap21",
+        "155_hmi_lang_logging_truth/"
+      ]
+    },
+    {
+      "name": "156_hmi_script_module",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "156_hmi_script_module.zap21",
+        "156_hmi_script_module_truth/"
+      ]
+    },
+    {
+      "name": "157_hmi_script_globaldef",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "157_hmi_script_globaldef.zap21",
+        "157_hmi_script_globaldef_truth/"
+      ]
+    },
+    {
+      "name": "158_hmi_textlist",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "158_hmi_textlist.zap21",
+        "158_hmi_textlist_truth/"
+      ]
+    },
+    {
+      "name": "159_hmi_graphiclist",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "159_hmi_graphiclist.zap21",
+        "159_hmi_graphiclist_truth/"
+      ]
+    },
+    {
+      "name": "160_hmi_plantview",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "160_hmi_plantview.zap21",
+        "160_hmi_plantview_truth/"
+      ]
+    },
+    {
+      "name": "161_hmi_plantview_node",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "161_hmi_plantview_node.zap21",
+        "161_hmi_plantview_node_truth/"
+      ]
+    },
+    {
+      "name": "162_hmi_opcua_connection",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "162_hmi_opcua_connection.zap21",
+        "162_hmi_opcua_connection_truth/"
+      ]
+    },
+    {
+      "name": "163_hmi_opcua_alarmtype",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "163_hmi_opcua_alarmtype.zap21",
+        "163_hmi_opcua_alarmtype_truth/"
+      ]
+    },
+    {
+      "name": "164_hmi_pc_base",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "164_hmi_pc_base.zap21"
+      ]
+    },
+    {
+      "name": "165_hmi_item_defaults",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "165_hmi_item_defaults.zap21",
+        "165_hmi_item_defaults_truth/"
+      ]
+    },
+    {
+      "name": "166_hmi_style_dark",
+      "kind": "tia-project-folder",
+      "tia": "V21",
+      "paths": [
+        "166_hmi_style_dark/",
+        "166_hmi_style_dark_truth/"
+      ]
+    },
+    {
+      "name": "167_hmi_style_bright",
+      "kind": "tia-project-folder",
+      "tia": "V21",
+      "paths": [
+        "167_hmi_style_bright/",
+        "167_hmi_style_bright_truth/"
+      ]
+    },
+    {
+      "name": "168_hmi_graphiclist_entry",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "168_hmi_graphiclist_entry.zap21",
+        "168_hmi_graphiclist_entry_truth/"
+      ]
+    },
+    {
+      "name": "169_hmi_start_screen",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "169_hmi_start_screen.zap21",
+        "169_hmi_start_screen_truth/"
+      ]
+    },
+    {
+      "name": "170_hmi_plant_object_type",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "170_hmi_plant_object_type.zap21",
+        "170_hmi_plant_object_type_truth/"
+      ]
+    },
+    {
+      "name": "171_hmi_thresholds",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "171_hmi_thresholds.zap21",
+        "171_hmi_thresholds_truth/"
+      ]
+    },
+    {
+      "name": "172_hmi_bar_segmented",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "172_hmi_bar_segmented.zap21",
+        "172_hmi_bar_segmented_truth/"
+      ]
+    },
+    {
+      "name": "174_hmi_scripts",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "174_hmi_scripts.zap21",
+        "174_hmi_scripts_truth/"
+      ]
+    },
+    {
+      "name": "200_hw_cycle_time",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "200_hw_cycle_time.zap21",
+        "200_hw_cycle_time_truth/"
+      ]
+    },
+    {
+      "name": "201_hw_clock_memory",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "201_hw_clock_memory.zap21",
+        "201_hw_clock_memory_truth/"
+      ]
+    },
+    {
+      "name": "202_hw_startup",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "202_hw_startup.zap21",
+        "202_hw_startup_truth/"
+      ]
+    },
+    {
+      "name": "203_hw_webserver",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "203_hw_webserver.zap21",
+        "203_hw_webserver_truth/"
+      ]
+    },
+    {
+      "name": "204_hw_access_level",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "204_hw_access_level.zap21",
+        "204_hw_access_level_truth/"
+      ]
+    },
+    {
+      "name": "205_hw_di_module",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "205_hw_di_module.zap21",
+        "205_hw_di_module_truth/"
+      ]
+    },
+    {
+      "name": "206_hw_io_start",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "206_hw_io_start.zap21",
+        "206_hw_io_start_truth/"
+      ]
+    },
+    {
+      "name": "207_hw_ob_cyclic",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "207_hw_ob_cyclic.zap21",
+        "207_hw_ob_cyclic_truth/"
+      ]
+    },
+    {
+      "name": "208_hw_process_image",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "208_hw_process_image.zap21",
+        "208_hw_process_image_truth/"
+      ]
+    },
+    {
+      "name": "209_hw_dq_module",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "209_hw_dq_module.zap21",
+        "209_hw_dq_module_truth/"
+      ]
+    },
+    {
+      "name": "210_hw_ip_address",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "210_hw_ip_address.zap21",
+        "210_hw_ip_address_truth/"
+      ]
+    },
+    {
+      "name": "211_hw_pn_name",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "211_hw_pn_name.zap21",
+        "211_hw_pn_name_truth/"
+      ]
+    },
+    {
+      "name": "212_hw_subnet",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "212_hw_subnet.zap21",
+        "212_hw_subnet_truth/"
+      ]
+    },
+    {
+      "name": "213_hw_io_system",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "213_hw_io_system.zap21",
+        "213_hw_io_system_truth/"
+      ]
+    },
+    {
+      "name": "214_hw_et200sp_station",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "214_hw_et200sp_station.zap21",
+        "214_hw_et200sp_station_truth/"
+      ]
+    },
+    {
+      "name": "215_hw_io_subnet",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "215_hw_io_subnet.zap21",
+        "215_hw_io_subnet_truth/"
+      ]
+    },
+    {
+      "name": "216_hw_io_device",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "216_hw_io_device.zap21",
+        "216_hw_io_device_truth/"
+      ]
+    },
+    {
+      "name": "217_hw_io_module",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "217_hw_io_module.zap21",
+        "217_hw_io_module_truth/"
+      ]
+    },
+    {
+      "name": "218_hw_s7_connection",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "218_hw_s7_connection.zap21",
+        "218_hw_s7_connection_truth/"
+      ]
+    },
+    {
+      "name": "219_hw_tcp_connection",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "219_hw_tcp_connection.zap21",
+        "219_hw_tcp_connection_truth/"
+      ]
+    },
+    {
+      "name": "220_hw_cm_dp",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "220_hw_cm_dp.zap21",
+        "220_hw_cm_dp_truth/"
+      ]
+    },
+    {
+      "name": "221_hw_profibus",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "221_hw_profibus.zap21",
+        "221_hw_profibus_truth/"
+      ]
+    },
+    {
+      "name": "222_hw_dp_master",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "222_hw_dp_master.zap21",
+        "222_hw_dp_master_truth/"
+      ]
+    },
+    {
+      "name": "223_hw_dp_station",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "223_hw_dp_station.zap21",
+        "223_hw_dp_station_truth/"
+      ]
+    },
+    {
+      "name": "224_hw_dp_subnet",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "224_hw_dp_subnet.zap21",
+        "224_hw_dp_subnet_truth/"
+      ]
+    },
+    {
+      "name": "225_hw_dp_slave",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "225_hw_dp_slave.zap21",
+        "225_hw_dp_slave_truth/"
+      ]
+    },
+    {
+      "name": "226_hw_port_link",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "226_hw_port_link.zap21",
+        "226_hw_port_link_truth/"
+      ]
+    },
+    {
+      "name": "227_hw_send_clock",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "227_hw_send_clock.zap21",
+        "227_hw_send_clock_truth/"
+      ]
+    },
+    {
+      "name": "228_hw_sync_domain",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "228_hw_sync_domain.zap21",
+        "228_hw_sync_domain_truth/"
+      ]
+    },
+    {
+      "name": "230_hw_opcua_on",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "230_hw_opcua_on.zap21",
+        "230_hw_opcua_on_truth/"
+      ]
+    },
+    {
+      "name": "231_hw_opcua_port",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "231_hw_opcua_port.zap21",
+        "231_hw_opcua_port_truth/"
+      ]
+    },
+    {
+      "name": "232_hw_ntp",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "232_hw_ntp.zap21",
+        "232_hw_ntp_truth/"
+      ]
+    },
+    {
+      "name": "233_hw_timezone",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "233_hw_timezone.zap21",
+        "233_hw_timezone_truth/"
+      ]
+    },
+    {
+      "name": "234_hw_sysdiag",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "234_hw_sysdiag.zap21",
+        "234_hw_sysdiag_truth/"
+      ]
+    },
+    {
+      "name": "236_hw_access_control",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "236_hw_access_control.zap21",
+        "236_hw_access_control_truth/"
+      ]
+    },
+    {
+      "name": "237_hw_confidential",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "237_hw_confidential.zap21",
+        "237_hw_confidential_truth/"
+      ]
+    },
+    {
+      "name": "238_hw_certificate",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "238_hw_certificate.zap21",
+        "238_hw_certificate_truth/"
+      ]
+    },
+    {
+      "name": "239_hw_webserver",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "239_hw_webserver.zap21",
+        "239_hw_webserver_truth/"
+      ]
+    },
+    {
+      "name": "240_hw_umac_user",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "240_hw_umac_user.zap21",
+        "240_hw_umac_user_truth/"
+      ]
+    },
+    {
+      "name": "241_hw_umac_role",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "241_hw_umac_role.zap21",
+        "241_hw_umac_role_truth/"
+      ]
+    },
+    {
+      "name": "242_hw_umac_user_role",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "242_hw_umac_user_role.zap21",
+        "242_hw_umac_user_role_truth/"
+      ]
+    },
+    {
+      "name": "243_hw_aiaq_module",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "243_hw_aiaq_module.zap21",
+        "243_hw_aiaq_module_truth/"
+      ]
+    },
+    {
+      "name": "244_hw_aiaq_value_status",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "244_hw_aiaq_value_status.zap21",
+        "244_hw_aiaq_value_status_truth/"
+      ]
+    },
+    {
+      "name": "245_hw_tm_count",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "245_hw_tm_count.zap21",
+        "245_hw_tm_count_truth/"
+      ]
+    },
+    {
+      "name": "246_hw_fcpu",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "246_hw_fcpu.zap21",
+        "246_hw_fcpu_truth/"
+      ]
+    },
+    {
+      "name": "247_hw_f_settings",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "247_hw_f_settings.zap21",
+        "247_hw_f_settings_truth/"
+      ]
+    },
+    {
+      "name": "248_hw_f_monitoring",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "248_hw_f_monitoring.zap21",
+        "248_hw_f_monitoring_truth/"
+      ]
+    },
+    {
+      "name": "249_hw_fdi_module",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "249_hw_fdi_module.zap21",
+        "249_hw_fdi_module_truth/"
+      ]
+    },
+    {
+      "name": "250_hw_fdi_dest_address",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "250_hw_fdi_dest_address.zap21",
+        "250_hw_fdi_dest_address_truth/"
+      ]
+    },
+    {
+      "name": "251_hw_fdi_shortcircuit",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "251_hw_fdi_shortcircuit.zap21",
+        "251_hw_fdi_shortcircuit_truth/"
+      ]
+    },
+    {
+      "name": "252_hw_f_runtime_group",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "252_hw_f_runtime_group.zap21",
+        "252_hw_f_runtime_group_truth/"
+      ]
+    },
+    {
+      "name": "253_hw_f_password",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "253_hw_f_password.zap21",
+        "253_hw_f_password_truth/"
+      ]
+    },
+    {
+      "name": "254_hw_channel_param",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "254_hw_channel_param.zap21",
+        "254_hw_channel_param_truth/"
+      ]
+    },
+    {
+      "name": "255_hw_channel_param2",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "255_hw_channel_param2.zap21",
+        "255_hw_channel_param2_truth/"
+      ]
+    },
+    {
+      "name": "300_classic_rack",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "300_classic_rack.zap21",
+        "300_classic_rack_truth/"
+      ]
+    },
+    {
+      "name": "301_classic_dp",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "301_classic_dp.zap21",
+        "301_classic_dp_truth/"
+      ]
+    },
+    {
+      "name": "302_classic_rack400",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "302_classic_rack400.zap21",
+        "302_classic_rack400_truth/"
+      ]
+    },
+    {
+      "name": "303_classic_rack_v19",
+      "kind": "tia-project-archive",
+      "tia": "V19",
+      "paths": [
+        "303_classic_rack_v19.zap19",
+        "303_classic_rack_v19_truth/"
+      ]
+    },
+    {
+      "name": "304_classic_dp_v19",
+      "kind": "tia-project-archive",
+      "tia": "V19",
+      "paths": [
+        "304_classic_dp_v19.zap19",
+        "304_classic_dp_v19_truth/"
+      ]
+    },
+    {
+      "name": "305_classic_rack400_v19",
+      "kind": "tia-project-archive",
+      "tia": "V19",
+      "paths": [
+        "305_classic_rack400_v19.zap19",
+        "305_classic_rack400_v19_truth/"
+      ]
+    },
+    {
+      "name": "306_classic_rack_v20",
+      "kind": "tia-project-archive",
+      "tia": "V20",
+      "paths": [
+        "306_classic_rack_v20.zap20",
+        "306_classic_rack_v20_truth/"
+      ]
+    },
+    {
+      "name": "307_classic_dp_v20",
+      "kind": "tia-project-archive",
+      "tia": "V20",
+      "paths": [
+        "307_classic_dp_v20.zap20",
+        "307_classic_dp_v20_truth/"
+      ]
+    },
+    {
+      "name": "308_classic_rack400_v20",
+      "kind": "tia-project-archive",
+      "tia": "V20",
+      "paths": [
+        "308_classic_rack400_v20.zap20",
+        "308_classic_rack400_v20_truth/"
+      ]
+    },
+    {
+      "name": "C01_classic_hmi",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "C01_classic_hmi.zap21",
+        "C01_classic_hmi_truth/"
+      ]
+    },
+    {
+      "name": "C02_classic_hmi_props",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "C02_classic_hmi_props.zap21",
+        "C02_classic_hmi_props_truth/"
+      ]
+    },
+    {
+      "name": "C03_classic_hmi_dyn",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "C03_classic_hmi_dyn.zap21",
+        "C03_classic_hmi_dyn_truth/"
+      ]
+    },
+    {
+      "name": "C03b_classic_hmi_alarms_trends_recipes",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "C03b_classic_hmi_alarms_trends_recipes.zap21",
+        "C03b_classic_hmi_alarms_trends_recipes_truth/"
+      ]
+    },
+    {
+      "name": "C04_classic_hmi_styles",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "C04_classic_hmi_styles.zap21",
+        "C04_classic_hmi_styles_truth/"
+      ]
+    },
+    {
+      "name": "C05_classic_hmi_graphics",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "C05_classic_hmi_graphics.zap21",
+        "C05_classic_hmi_graphics_truth/"
+      ]
+    },
+    {
+      "name": "C06_classic_hmi_faceplates",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "C06_classic_hmi_faceplates.zap21",
+        "C06_classic_hmi_faceplates_truth/"
+      ]
+    },
+    {
+      "name": "F01_hmi_allobjects",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "F01_hmi_allobjects.zap21",
+        "F01_hmi_allobjects_truth/"
+      ]
+    },
+    {
+      "name": "F02_hmi_faceplates_crash",
+      "kind": "tia-project-folder",
+      "tia": "V21",
+      "paths": [
+        "F02_hmi_faceplates_crash/"
+      ]
+    },
+    {
+      "name": "F03_hmi_faceplates_user",
+      "kind": "tia-project-folder",
+      "tia": "V21",
+      "paths": [
+        "F03_hmi_faceplates_user/",
+        "F03_hmi_faceplates_user_truth/"
+      ]
+    },
+    {
+      "name": "F05_fp_iface_instance",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "F05_fp_iface_instance.zap21",
+        "F05_fp_iface_instance_truth/"
+      ]
+    },
+    {
+      "name": "F12_iface_tags",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "F12_iface_tags.zap21"
+      ]
+    },
+    {
+      "name": "F15_local_tag",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "F15_local_tag.zap21"
+      ]
+    },
+    {
+      "name": "F16_iface_props",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "F16_iface_props.zap21",
+        "F16_iface_props_truth/"
+      ]
+    },
+    {
+      "name": "F18_iface_event",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "F18_iface_event.zap21"
+      ]
+    },
+    {
+      "name": "F18b_event_handler",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "F18b_event_handler.zap21",
+        "F18b_event_handler_truth/"
+      ]
+    },
+    {
+      "name": "F18c_event_funclist",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "F18c_event_funclist.zap21",
+        "F18c_event_funclist_truth/"
+      ]
+    },
+    {
+      "name": "F20_type_props",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "F20_type_props.zap21"
+      ]
+    },
+    {
+      "name": "F30_nested",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "F30_nested.zap21",
+        "F30_nested_truth/"
+      ]
+    },
+    {
+      "name": "F32_multilingual",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "F32_multilingual.zap21",
+        "F32_multilingual_truth/"
+      ]
+    },
+    {
+      "name": "F33_control_columns",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "F33_control_columns.zap21",
+        "F33_control_columns_truth/"
+      ]
+    },
+    {
+      "name": "F36_popup_alwaysdownload",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "F36_popup_alwaysdownload.zap21",
+        "F36_popup_alwaysdownload_truth/"
+      ]
+    },
+    {
+      "name": "F40_fp_type_scripts",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "F40_fp_type_scripts.zap21"
+      ]
+    },
+    {
+      "name": "L01_udt_type_inwork",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L01_udt_type_inwork.zap21",
+        "L01_udt_type_inwork_truth/"
+      ]
+    },
+    {
+      "name": "L02_udt_type_released",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L02_udt_type_released.zap21",
+        "L02_udt_type_released_truth/"
+      ]
+    },
+    {
+      "name": "L03_udt_type_v2",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L03_udt_type_v2.zap21",
+        "L03_udt_type_v2_truth/"
+      ]
+    },
+    {
+      "name": "L04_default_changed",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L04_default_changed.zap21",
+        "L04_default_changed_truth/"
+      ]
+    },
+    {
+      "name": "L05_fb_type_inwork",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L05_fb_type_inwork.zap21",
+        "L05_fb_type_inwork_truth/"
+      ]
+    },
+    {
+      "name": "L06_fb_type_released",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L06_fb_type_released.zap21",
+        "L06_fb_type_released_truth/"
+      ]
+    },
+    {
+      "name": "L07_fc_type",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L07_fc_type.zap21",
+        "L07_fc_type_truth/"
+      ]
+    },
+    {
+      "name": "L08_type_in_folder",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L08_type_in_folder.zap21",
+        "L08_type_in_folder_truth/"
+      ]
+    },
+    {
+      "name": "L09_type_depends",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L09_type_depends.zap21",
+        "L09_type_depends_truth/"
+      ]
+    },
+    {
+      "name": "L10_mc_fc",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L10_mc_fc.zap21",
+        "L10_mc_fc_truth/"
+      ]
+    },
+    {
+      "name": "L11_mc_fb_udt",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L11_mc_fb_udt.zap21",
+        "L11_mc_fb_udt_truth/"
+      ]
+    },
+    {
+      "name": "L12_mc_two",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L12_mc_two.zap21",
+        "L12_mc_two_truth/"
+      ]
+    },
+    {
+      "name": "L13_mc_instantiate",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L13_mc_instantiate.zap21",
+        "L13_mc_instantiate_truth/"
+      ]
+    },
+    {
+      "name": "L14_mc_delete",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L14_mc_delete.zap21",
+        "L14_mc_delete_truth/"
+      ]
+    },
+    {
+      "name": "L15_mc_db",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L15_mc_db.zap21",
+        "L15_mc_db_truth/"
+      ]
+    },
+    {
+      "name": "L16_inst_two_devices",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L16_inst_two_devices.zap21",
+        "L16_inst_two_devices_truth/"
+      ]
+    },
+    {
+      "name": "L17_inst_outdated",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L17_inst_outdated.zap21",
+        "L17_inst_outdated_truth/"
+      ]
+    },
+    {
+      "name": "L18_inst_edit_outdated",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L18_inst_edit_outdated.zap21",
+        "L18_inst_edit_outdated_truth/"
+      ]
+    },
+    {
+      "name": "L19_version_discarded",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L19_version_discarded.zap21",
+        "L19_version_discarded_truth/"
+      ]
+    },
+    {
+      "name": "L20_default_two_devices",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L20_default_two_devices.zap21",
+        "L20_default_two_devices_truth/"
+      ]
+    },
+    {
+      "name": "L21_fb_inst_outdated",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L21_fb_inst_outdated.zap21",
+        "L21_fb_inst_outdated_truth/"
+      ]
+    },
+    {
+      "name": "L22_update_removes_unused",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L22_update_removes_unused.zap21",
+        "L22_update_removes_unused_truth/"
+      ]
+    },
+    {
+      "name": "L23_inst_called",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L23_inst_called.zap21",
+        "L23_inst_called_truth/"
+      ]
+    },
+    {
+      "name": "L24_inst_update_fb",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L24_inst_update_fb.zap21",
+        "L24_inst_update_fb_truth/"
+      ]
+    },
+    {
+      "name": "L25_version_deleted",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L25_version_deleted.zap21",
+        "L25_version_deleted_truth/"
+      ]
+    },
+    {
+      "name": "L26_type_obsolete",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L26_type_obsolete.zap21",
+        "L26_type_obsolete_truth/"
+      ]
+    },
+    {
+      "name": "L27_inst_update_udt",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L27_inst_update_udt.zap21",
+        "L27_inst_update_udt_truth/"
+      ]
+    },
+    {
+      "name": "L28_mc_in_folder",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L28_mc_in_folder.zap21",
+        "L28_mc_in_folder_truth/"
+      ]
+    },
+    {
+      "name": "L29_version_content",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L29_version_content.zap21",
+        "L29_version_content_truth/"
+      ]
+    },
+    {
+      "name": "L30_glib_empty",
+      "kind": "tia-library-archive",
+      "tia": "V21",
+      "paths": [
+        "L30_glib_empty.zal21",
+        "L30_glib_empty_truth/"
+      ]
+    },
+    {
+      "name": "L31_glib_type",
+      "kind": "tia-library-archive",
+      "tia": "V21",
+      "paths": [
+        "L31_glib_type.zal21",
+        "L31_glib_type_truth/"
+      ]
+    },
+    {
+      "name": "L32_glib_mc_device",
+      "kind": "tia-library-archive",
+      "tia": "V21",
+      "paths": [
+        "L32_glib_mc_device.zal21",
+        "L32_glib_mc_device_truth/"
+      ]
+    },
+    {
+      "name": "L33_proj_update_from_glib",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L33_proj_update_from_glib.zap21",
+        "L33_proj_update_from_glib_truth/"
+      ]
+    },
+    {
+      "name": "L34_proj_mc_from_glib",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L34_proj_mc_from_glib.zap21",
+        "L34_proj_mc_from_glib_truth/"
+      ]
+    },
+    {
+      "name": "L35_device_from_mc",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L35_device_from_mc.zap21",
+        "L35_device_from_mc_truth/"
+      ]
+    },
+    {
+      "name": "L36_glib_mc_deleted",
+      "kind": "tia-library-archive",
+      "tia": "V21",
+      "paths": [
+        "L36_glib_mc_deleted.zal21",
+        "L36_glib_mc_deleted_truth/"
+      ]
+    },
+    {
+      "name": "L37_hmi_lib_types",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L37_hmi_lib_types.zap21",
+        "L37_hmi_lib_types_truth/"
+      ]
+    },
+    {
+      "name": "L38_hmi_lib_type_content",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L38_hmi_lib_type_content.zap21",
+        "L38_hmi_lib_type_content_truth/"
+      ]
+    },
+    {
+      "name": "L39_hmi_lib_textlist_type",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L39_hmi_lib_textlist_type.zap21",
+        "L39_hmi_lib_textlist_type_truth/"
+      ]
+    },
+    {
+      "name": "L40_hmi_lib_graphiclist_type",
+      "kind": "tia-project-archive",
+      "tia": "V21",
+      "paths": [
+        "L40_hmi_lib_graphiclist_type.zap21",
+        "L40_hmi_lib_graphiclist_type_truth/"
+      ]
+    },
+    {
+      "name": "step7/basic300",
+      "kind": "step7-project",
+      "paths": [
+        "step7/basic300/"
+      ]
+    },
+    {
+      "name": "step7/hw300",
+      "kind": "step7-project",
+      "paths": [
+        "step7/hw300/"
+      ]
+    },
+    {
+      "name": "step7/stl300",
+      "kind": "step7-project",
+      "paths": [
+        "step7/stl300/"
+      ]
+    }
+  ]
+}

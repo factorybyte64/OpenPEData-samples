@@ -1,0 +1,4 @@
+# Third-party device descriptions that stay local
+local_gsd/
+*.zip
+__pycache__/
